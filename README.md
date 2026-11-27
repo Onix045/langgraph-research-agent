@@ -43,7 +43,7 @@ Multi-agent research and document analysis system built with [LangGraph](https:/
 ## Quick start
 
 ```bash
-git clone https://github.com/adam-eques/langgraph-research-agent
+git clone https://github.com/Onix045/langgraph-research-agent
 cd langgraph-research-agent
 python -m venv .venv && source .venv/bin/activate  # Windows: .venv\Scripts\activate
 pip install -e ".[dev]"
